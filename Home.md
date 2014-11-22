@@ -10,13 +10,19 @@ Just download the latest jar from release section (see link at the top) and foll
 
 Input Parameter
 
---action  :“load” OR "extract" OR “augment” OR “downloadxmd” OR “uploadxmd” OR "detectEncoding" 
-**load**: for loading csv, 
-**augment**: for augmenting existing datasets, 
-**downloadxmd**: to download existing xmd files, 
-**uploadxmd**: for uploading user.xmd.json, 
-**extract**: for extracting data from salesforce, 
-**detectEncoding**: To detect the encoding of the inputFile.
+--action  :“load” OR "extract" OR “augment” OR “downloadxmd” OR “uploadxmd” OR "detectEncoding"  
+ 
+**load**: for loading csv  
+ 
+**augment**: for augmenting existing datasets  
+
+**downloadxmd**: to download existing xmd files  
+
+**uploadxmd**: for uploading user.xmd.json  
+
+**extract**: for extracting data from salesforce  
+
+**detectEncoding**: To detect the encoding of the inputFile  
 
 --u       : Salesforce.com login
 
