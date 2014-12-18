@@ -6,6 +6,9 @@ Salesforce.com Analytics Cloud DatasetUtils is a reference implementation of the
 ## Running DatasetUtils
 Just download the latest jar from release section (see link at the top) and follow the examples below:
 
+Best is to run in interactive mode. open a terminal and type in: java -jar datasetutil-<version>.jar
+Follow the prompts to perform you actions
+ 
     java -jar datasetutil-<version>.jar --action <action> --u <user@domain.com> --dataset <dataset> --app <app> --inputFile <inputFile> --endpoint <endPoint>
 
 Input Parameter
