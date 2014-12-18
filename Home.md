@@ -76,6 +76,8 @@ Input Parameter
 ## Usage Example 7: Detect inputFie encoding
     java -jar datasetutils-32.0.0.jar --action detectEncoding --inputFile Opportunity.csv
 
+## Usage Example 8: download error logs file for csv uploads
+    java -jar datasetutils-32.0.0.jar --action downloadErrorFile --u pgupta@force.com --p @#@#@# --dataset puntest
 
 ## Building DatasetUtils
     git clone git@github.com:forcedotcom/Analytics-Cloud-Dataset-Utils.git
