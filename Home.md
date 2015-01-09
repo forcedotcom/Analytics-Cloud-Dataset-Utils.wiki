@@ -3,8 +3,8 @@
 Salesforce.com Analytics Cloud DatasetUtils is a reference implementation of the Analytics cloud External data API. 
 
 
-## Running DatasetUtils
-Just download the latest jar from release section (see link at the top) and follow the examples below:
+## Running Dataset Utils
+Download the latest jar from release section (see link at the top) and follow the examples below:
 
 Best is to run in interactive mode. open a terminal and type in the following command and follow the prompts on the console: 
 
@@ -16,19 +16,21 @@ Or you can pass in all the param in the command line and let it run in uninterru
 
 Input Parameter
 
---action  :“load” OR "extract" OR “augment” OR “downloadxmd” OR “uploadxmd” OR "detectEncoding"  
+--action  :"load" OR "defineExtractFlow" OR "defineAugmentFlow"  OR "downloadxmd"  OR "uploadxmd"  OR "detectEncoding" OR "downloadErrorFile"
  
 **load**: for loading csv  
  
-**augment**: for augmenting existing datasets  
+**defineAugmentFlow **: for augmenting existing datasets  
 
 **downloadxmd**: to download existing xmd files  
 
 **uploadxmd**: for uploading user.xmd.json  
 
-**extract**: for extracting data from salesforce  
+**defineExtractFlow**: for extracting data from salesforce  
 
 **detectEncoding**: To detect the encoding of the inputFile  
+
+**downloadErrorFile**: To downloading the error file for csv upload jobs
 
 --u       : Salesforce.com login
 
@@ -68,10 +70,10 @@ Input Parameter
     java -jar datasetutils-32.0.0.jar --action uploadxmd --u pgupta@force.com --p @#@#@# --inputFile user.xmd.json --dataset puntest
 
 ## Usage Example 5: Augment datasets
-    java -jar datasetutils-32.0.0.jar --action augment --u pgupta@force.com --p @#@#@#
+    java -jar datasetutils-32.0.0.jar --action defineAugmentFlow --u pgupta@force.com --p @#@#@#
 
 ## Usage Example 6: Extract salesforce data
-    java -jar datasetutils-32.0.0.jar --action extract --u pgupta@force.com --p @#@#@# --rootObject OpportunityLineItem
+    java -jar datasetutils-32.0.0.jar --action defineExtractFlow --u pgupta@force.com --p @#@#@# --rootObject OpportunityLineItem
 
 ## Usage Example 7: Detect inputFie encoding
     java -jar datasetutils-32.0.0.jar --action detectEncoding --inputFile Opportunity.csv
