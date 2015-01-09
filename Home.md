@@ -20,7 +20,7 @@ Input Parameter
  
 **load**: for loading csv  
 
-**defineAugmentFlow **: for augmenting existing datasets  
+**defineAugmentFlow**: for augmenting existing datasets  
 
 **downloadxmd**: to download existing xmd files  
 
