@@ -39,5 +39,7 @@ Complete Field from above example:
       `"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"`
     `}`
 
+## How do I Sort a CSV before computing a new field
+First, sorting a CSV is only required if you are adding a computedField to your CSV. Otherwise no sorting is required. Assuming you want to calculate a new field. lets say in the above example you want to calculate the change in opportunity Amount after each update to an opportunity. To do this kind of computation the data must be sorted by 1. OpportunityID 2. SystemModstamp
 
-
+To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID  and set "sortIndex" : 2 for field SystemModstamp. This would sort the file by OpportunityID and SystemModstamp
