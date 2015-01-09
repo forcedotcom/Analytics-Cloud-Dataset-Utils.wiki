@@ -1,4 +1,4 @@
-1. How do I add computed field to the csv
+## How do I add computed field to the csv
 * First run the upload action for your csv. This will generate the default json for your csv
 * Then Edit the json (use http://www.jsoneditoronline.org/) and at the end of the last field add a new field.
 * Make sure the type of the field is the return type of computation formula
