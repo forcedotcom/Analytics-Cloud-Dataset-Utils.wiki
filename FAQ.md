@@ -1,0 +1,16 @@
+1. How do I add computed field to the csv
+* First run the upload action for your csv. This will generate the default json for your csv
+* Then Edit the json (use http://www.jsoneditoronline.org/) and at the end of the last field add a new field.
+* Make sure the type of the field is the return type of computation formula
+* In the field set attribute 'isComputedField' to true
+* In the field set attribute 'computedFieldExpression' to the formula you want to use to calculate your field, for example:
+
+"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"
+
+prev refers to the previous row
+curr refers to the current row
+OpportunityId and Amount are the name of the column. You cannot refer to columns that do not exist in your csv. But you can refer to computed fields before this field.
+
+
+
+
