@@ -12,6 +12,32 @@ prev refers to the previous row
 curr refers to the current row
 OpportunityId and Amount are the name of the column. You cannot refer to columns that do not exist in your csv. But you can refer to computed fields before this field.
 
+Complete Field from above example:
+
+`{`
+      `"name" : "AmountDelta",`
+      `"fullyQualifiedName" : "AmountDelta",`
+      `"label" : "AmountDelta",`
+      `"description" : "AmountDelta",`
+      `"type" : "Numeric",`
+      `"precision" : 18,`
+      `"scale" : 1,`
+      `"defaultValue" : "0",`
+      `"format" : null,`
+      `"isSystemField" : false,`
+      `"isUniqueId" : false,`
+      `"isMultiValue" : false,`
+      `"multiValueSeparator" : null,`
+      `"fiscalMonthOffset" : 0,`
+      `"firstDayOfWeek" : 1,`
+      `"canTruncateValue" : true,`
+      `"isSkipped" : false,`
+      `"decimalSeparator" : ".",`
+      `"sortIndex" : 0,`
+      `"isSortAscending" : true,`
+      `"isComputedField" : true,`
+      `"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"`
+    `}`
 
 
 
