@@ -42,9 +42,6 @@ Input Parameter
 
 **downloadErrorFile**: To downloading the error file for csv upload jobs
 
-server  : set this to true if you want to run this in server mode and use the UI. **If you give this param all other params will be ignored**
-
-
 --u       : Salesforce.com login
 
 --p       : (Optional) Salesforce.com password,if omitted you will be prompted
@@ -69,6 +66,7 @@ server  : set this to true if you want to run this in server mode and use the UI
 
 --CodingErrorAction:(optional) What to do in case input characters are not UTF8: IGNORE|REPORT|REPLACE. Default REPORT. If you change this option you risk importing garbage characters
 
+--server  : set this to true if you want to run this in server mode and use the UI. **If you give this param all other params will be ignored**
 
 ## Usage Example 1: Only Generate the schema file from CSV
     java -jar datasetutils-32.0.0.jar --action load --inputFile Opportunity.csv
