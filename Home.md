@@ -4,7 +4,7 @@ Salesforce.com Analytics Cloud DatasetUtils is a reference implementation of the
 
 ## Downloading DatasetUtils
 
-Download the latest jar from release section (see link at the top) and follow the examples below:
+Download the latest jar from [releases](https://github.com/forcedotcom/Analytics-Cloud-Dataset-Utils/releases) and follow the examples below:
 
 ## Running DatasetUtils
 
