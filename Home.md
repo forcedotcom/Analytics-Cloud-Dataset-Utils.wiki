@@ -2,9 +2,19 @@
 
 Salesforce.com Analytics Cloud DatasetUtils is a reference implementation of the Analytics cloud External data API. 
 
+## Downloading DatasetUtils
 
-## Running Dataset Utils
 Download the latest jar from release section (see link at the top) and follow the examples below:
+
+## Running DatasetUtils
+
+### Server mode with Web UI
+
+To start the jar in server mode and use the web UI to upload open a console and enter the following command:
+ 
+    java -jar datasetutil-<version>.jar --server true
+
+### Console Mode
 
 Best is to run in interactive mode. open a terminal and type in the following command and follow the prompts on the console: 
 
