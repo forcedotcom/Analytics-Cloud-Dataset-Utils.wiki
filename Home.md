@@ -12,7 +12,7 @@ Download the latest jar from [releases](https://github.com/forcedotcom/Analytics
 
 Download and install Java 7 (JDK not JRE) or higher from Oracle
 
-* [Orcale JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 After installation is complete. open a console and check the java version is 7 or higher by running the following command:
 
