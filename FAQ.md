@@ -47,8 +47,9 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 ## How do I configure a proxy
 
 1. Go to the folder in which you saved the datatset util jar
-2. Open the file settings.json under config sub folder
-3. Specify the proxy settings
+1. Open the file settings.json under config sub folder
+1. Specify the proxy settings
+***
 * Proxy host	The host name of the proxy server, if applicable.
 * Proxy port	The proxy server port.
 * Proxy username	The username for proxy server authentication.
