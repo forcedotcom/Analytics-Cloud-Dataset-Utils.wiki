@@ -49,8 +49,9 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 1. Go to the folder in which you saved the datatset util jar
 1. Open the file settings.json under config sub folder
 1. Specify the proxy settings
-### ### Proxy host	The host name of the proxy server, if applicable.
-### Proxy port	The proxy server port.
-### Proxy username	The username for proxy server authentication.
-### Proxy password	The password for proxy server authentication.
-### Proxy NTLM domain	The name of the Windows domain used for NTLM authentication (only when using NTLM proxy).
+
+`proxyHost:	The host name of the proxy server, if applicable.`
+`proxyPort:	The proxy server port.`
+`proxyUsername:	The username for proxy server authentication.`
+`proxyPassword:	The password for proxy server authentication.`
+`proxyNtlmDomain: The name of the Windows domain used for NTLM authentication (only when using NTLM proxy).`
