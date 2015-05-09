@@ -43,3 +43,14 @@ Complete Field from above example:
 First, sorting a CSV is only required if you are adding a computedField to your CSV. Otherwise no sorting is required. Assuming you want to calculate a new field. lets say in the above example you want to calculate the change in opportunity Amount after each update to an opportunity. To do this kind of computation the data must be sorted by 1. OpportunityID 2. SystemModstamp
 
 To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID  and set "sortIndex" : 2 for field SystemModstamp. This would sort the file by OpportunityID and SystemModstamp
+
+## How do I configure a proxy
+
+1. Go to the folder in which you saved the datatset util jar
+2. Open the file settings.json under config sub folder
+3. Specify the proxy settings
+Proxy host	The host name of the proxy server, if applicable.
+Proxy port	The proxy server port.
+Proxy username	The username for proxy server authentication.
+Proxy password	The password for proxy server authentication.
+Proxy NTLM domain	The name of the Windows domain used for NTLM authentication (only when using NTLM proxy).
