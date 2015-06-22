@@ -87,8 +87,11 @@ es_CL		Ch$-1.235	-1.234,56	-1.235	-123.456%	Spanish (Chile)
 de_AT		-€ 1.234,56	-1.234,56	-1.235	-123.456%	German (Austria)
 
 en_GB		-£1,234.56	-1,234.56	-1,235	-123,456%	English (United Kingdom)
+
 es_PA		(B1,234.56)	-1,234.56	-1,235	-123,456%	Spanish (Panama)
+
 ar_YE		ر.ي.‏ 1,234.56-	1,234.56-	1,235-	-123,456%	Arabic (Yemen)
+
 mk_MK		-Den 1.234,56	(1.234,56)	(1.235)	-123.456%	Macedonian (Macedonia)
 
 en_CA		-$1,234.56	-1,234.56	-1,235	-123,456%	English (Canada)
@@ -104,6 +107,7 @@ zh_CN		-￥1,234.56	-1,234.56	-1,235	-123,456%	Chinese (China)
 es_HN		(L1,234.56)	-1,234.56	-1,235	-123,456%	Spanish (Honduras)
 
 en_US		($1,234.56)	-1,234.56	-1,235	-123,456%	English (United States)
+
 ar_MA		د.م.‏ 1,234.56-	1,234.56-	1,235-	-123,456%	Arabic (Morocco)
 
 in_ID		-Rp1.234,56	-1.234,56	-1.235	-123.456%	Indonesian (Indonesia)
@@ -213,6 +217,7 @@ fr_CH		SFr.-1'234.56	-1'234.56	-1'235	-123'456 %	French (Switzerland)
 mt_MT		-€1,234.56	-1,234.56	-1,235	-123,456%	Maltese (Malta)
 
 ar_BH		د.ب.‏ 1,234.56-	1,234.56-	1,235-	-123,456%	Arabic (Bahrain)
+
 sr_ME		-€ 1.234,56	-1.234,56	-1.235	-123.456%	Serbian (Montenegro)
 
 pt_BR		-R$ 1.234,56	-1.234,56	-1.235	-123.456%	Portuguese (Brazil)
@@ -240,6 +245,7 @@ es_UY		(NU$1.234,56)	-1.234,56	-1.235	-123.456%	Spanish (Uruguay)
 en_IE		-€1,234.56	-1,234.56	-1,235	-123,456%	English (Ireland)
 
 en_IN		-Rs.1,234.56	-1,234.56	-1,235	-123,456%	English (India)
+
 ar_OM		ر.ع.‏ 1,234.56-	1,234.56-	1,235-	-123,456%	Arabic (Oman)
 
 sr_CS		-CSD 1.234,56	-1.234,56	-1.235	-123.456%	Serbian (Serbia and Montenegro)
