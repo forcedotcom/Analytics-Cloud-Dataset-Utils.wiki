@@ -64,6 +64,7 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 
 Decimal, Currency and Percentage formats are supported in the default local format. The various formats are
 
+
 |Locale CODE|Currency|Decimal|Integer|Percent|Locale Description|
 |-----------+--------+-------+-------+-------+------------------+
 
