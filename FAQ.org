@@ -9,11 +9,11 @@
 
 The syntax for this Expression is Java Script. In theory you can do any calculations that you can do in standard java script engine
 
-prev refers to the previous row
+* prev refers to the previous row
 
-curr refers to the current row
+* curr refers to the current row
 
-OpportunityId and Amount are the name of the column. You cannot refer to columns that do not exist in your csv. But you can refer to computed fields before this field.
+* OpportunityId and Amount are the name of the column. You cannot refer to columns that do not exist in your csv. But you can refer to computed fields before this field.
 
 Complete Field from above example:
 
@@ -42,12 +42,12 @@ Complete Field from above example:
       `"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"`
     `}`
 
-## How do I Sort a CSV before computing a new field
+* How do I Sort a CSV before computing a new field
 First, sorting a CSV is only required if you are adding a computedField to your CSV. Otherwise no sorting is required. Assuming you want to calculate a new field. lets say in the above example you want to calculate the change in opportunity Amount after each update to an opportunity. To do this kind of computation the data must be sorted by 1. OpportunityID 2. SystemModstamp
 
 To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID  and set "sortIndex" : 2 for field SystemModstamp. This would sort the file by OpportunityID and SystemModstamp
 
-## How do I configure a proxy
+* How do I configure a proxy
 
 1. Go to the folder in which you saved the datatset util jar
 1. Open the file settings.json under config sub folder
@@ -63,12 +63,9 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 
 `proxyNtlmDomain: The name of the Windows domain used for NTLM authentication (only when using NTLM proxy).`
 
-## What all number formats are supported
+* What all number formats are supported
 
 Decimal, Currency and Percentage formats are supported in the default local format. The various formats are
-
-| Option | Default | Description |
-|--------+---------+-------------+
 
 |Locale CODE|Currency|Decimal|Integer|Percent|Locale Description|
 |-----------+--------+-------+-------+-------+------------------+
