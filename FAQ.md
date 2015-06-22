@@ -64,8 +64,8 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 
 Decimal, Currency and Percentage formats are supported in the default local format. The various formats are
 
-`ISO_CODE	Currency	Decimal		Integer	Percent		Description
-
+ISO_CODE|	Currency |	Decimal |		Integer |	Percent |Locale Description
+|-------+--------- +---------+----------+---------+------------------+
 ms_MY		(RM1,234.56)	-1,234.56	-1,235	-123,456%	Malay (Malaysia)
 
 ar_QA		ر.ق.‏ 1,234.56-	1,234.56-	1,235-	-123,456%	Arabic (Qatar)
