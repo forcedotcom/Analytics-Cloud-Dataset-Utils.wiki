@@ -184,10 +184,17 @@ Decimal, Currency and Percentage formats are supported in the default local form
 
 * How does multiple Dataflows work
 
-The Server only supports a single workflow. This tools enables multiple Dataflows by storing them locally as separate Dataflow files. When the dataflow is executed by the scheduler. This tool will replace the default server workflow with the contents of this local data flow file and kick off the dataflow in the server. When the dataflow is finished the server dataflow is replaced by a blank dataflow.
+The Server only supports a single workflow. This tools enables multiple Dataflows by storing them locally as separate Dataflow files. When the dataflow is executed by the scheduler. This tool will replace the default server workflow with the contents of this local dataflow file and kick off the dataflow on the server. When the dataflow is finished the server dataflow is replaced by a blank dataflow.
 
-In effect the server dataflow is only used as placeholder for the local dataflows. If you want to keep the default server dataflow you must store it locally by creating a new dataflow.
+In effect the server dataflow is only used as placeholder for the local dataflows. If you want to keep the default server dataflow you must store it locally by creating a new dataflow locally.
 
+
+* How does the scheduler work
+
+First you create a schedule and choose the frequency and the dataflows to run at that schedule. When the schedule is triggered the datasetutil will replace the default server dataflow with the locally scheduled dataflow. when the dataflow finishes then the next dataflow is executed.
+
+1. You must login manually through the UI for the scheduler to start
+1. The datasetutils must be running all the time
 
 
  
