@@ -181,3 +181,13 @@ Decimal, Currency and Percentage formats are supported in the default local form
 |et_EE|-1 234,56 €|-1 234,56|-1 235|-123 456%|Estonian (Estonia)|
 |el_CY|-€1.234,56|-1.234,56|-1.235|-123.456%|Greek (Cyprus)|
 |fr_FR|-1 234,56 €|-1 234,56|-1 235|-123 456 %|French (France)|
+
+* How does multiple Dataflows work
+
+The Server only supports a single workflow. This tools enables multiple Dataflows by storing them locally as separate Dataflow files. When the dataflow is executed by the scheduler. This tool will replace the default server workflow with the contents of this local data flow file and kick off the dataflow in the server. When the dataflow is finished the server dataflow is replaced by a blank dataflow.
+
+In effect the server dataflow is only used as placeholder for the local dataflows. If you want to keep the default server dataflow you must store it locally by creating a new dataflow.
+
+
+
+ 
