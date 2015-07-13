@@ -4,8 +4,9 @@
 1. Make sure the type of the field is the return type of computation formula
 1. In the field set attribute 'isComputedField' to true
 1. In the field set attribute 'computedFieldExpression' to the formula you want to use to calculate your field, for example:
-
+#+BEGIN_EXAMPLE
 `"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"`
+#+END_EXAMPLE
 
 The syntax for this Expression is Java Script. In theory you can do any calculations that you can do in standard java script engine
 
@@ -55,15 +56,13 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 1. Open the file settings.json under config sub folder
 1. Specify the proxy settings
 
-`proxyHost:	The host name of the proxy server, if applicable.`
-
-`proxyPort:	The proxy server port.`
-
-`proxyUsername:	The username for proxy server authentication.`
-
-`proxyPassword:	The password for proxy server authentication.`
-
-`proxyNtlmDomain: The name of the Windows domain used for NTLM authentication (only when using NTLM proxy).`
+|Property|Description|
+|--------+-----------+
+|proxyHost|The host name of the proxy server, if applicable|
+|proxyPort|The proxy server port|
+|proxyUsername|The username for proxy server authentication|
+|proxyPassword|The password for proxy server authentication|
+|proxyNtlmDomain|The name of the Windows domain used for NTLM authentication (only when using NTLM proxy)|
 
 * What all number formats are supported
 
