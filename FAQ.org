@@ -18,30 +18,30 @@ The syntax for this Expression is Java Script. In theory you can do any calculat
 Complete Field definition from above example:
 
 #+BEGIN_EXAMPLE
-`{`
-      `"name" : "AmountDelta",`
-      `"fullyQualifiedName" : "AmountDelta",`
-      `"label" : "AmountDelta",`
-      `"description" : "AmountDelta",`
-      `"type" : "Numeric",`
-      `"precision" : 18,`
-      `"scale" : 1,`
-      `"defaultValue" : "0",`
-      `"format" : null,`
-      `"isSystemField" : false,`
-      `"isUniqueId" : false,`
-      `"isMultiValue" : false,`
-      `"multiValueSeparator" : null,`
-      `"fiscalMonthOffset" : 0,`
-      `"firstDayOfWeek" : 1,`
-      `"canTruncateValue" : true,`
-      `"isSkipped" : false,`
-      `"decimalSeparator" : ".",`
-      `"sortIndex" : 0,`
-      `"isSortAscending" : true,`
-      `"isComputedField" : true,`
-      `"computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"`
-    `}`
+{
+      "name" : "AmountDelta",
+      "fullyQualifiedName" : "AmountDelta",
+      "label" : "AmountDelta",
+      "description" : "AmountDelta",
+      "type" : "Numeric",
+      "precision" : 18,
+      "scale" : 1,
+      "defaultValue" : "0",
+      "format" : null,
+      "isSystemField" : false,
+      "isUniqueId" : false,
+      "isMultiValue" : false,
+      "multiValueSeparator" : null,
+      "fiscalMonthOffset" : 0,
+      "firstDayOfWeek" : 1,
+      "canTruncateValue" : true,
+      "isSkipped" : false,
+      "decimalSeparator" : ".",
+      "sortIndex" : 0,
+      "isSortAscending" : true,
+      "isComputedField" : true,
+      "computedFieldExpression" : "if (prev.get('OpportunityId') != curr.get('OpportunityId')) {0} else {curr.get('Amount') - prev.get('Amount')}"
+    }
 #+END_EXAMPLE
 
 * How do I Sort a CSV before computing a new field
