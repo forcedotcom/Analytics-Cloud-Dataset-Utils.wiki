@@ -31,6 +31,7 @@ The schema of the target dataset must exactly match the schema of the file being
       "isSkipped" : false,
       "decimalSeparator" : "."
     }
+#+END_EXAMPLE
 
 * How do I add computed field to the csv
 1. 1. First run the upload action for your csv. This will generate the default json for your csv
