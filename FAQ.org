@@ -1,5 +1,5 @@
 * What happens if a file that is being uploaded has errors
-If some rows fail because of data issues then that row is skipped and written to an error file <file_name>_err.csv, This file has the error and the original row that failed.  The rest of the file is uplaoded and processed.
+If some rows fail because of data issues then that row is skipped and written to an error file <file_name>_err.csv, This file has the error and the original row that failed.  The rest of the file is uploaded and processed.
 
 If the number of failures exceeds 10,000 then the entire file is rejected and processing is stopped
 
