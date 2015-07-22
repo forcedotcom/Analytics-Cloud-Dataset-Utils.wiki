@@ -1,3 +1,37 @@
+* What happens if a file that is being uploaded has errors
+If some rows fail because of data issues then that row is skipped and written to an error file <file_name>_err.csv, This file has the error and the original row that failed.  The rest of the file is uplaoded and processed.
+
+If the number of failures exceeds 10,000 then the entire file is rejected and processing is stopped
+
+* How does upsert work
+If you want to upsert data to a dataset then that dataset must have a UniqueId defined. You can do that by editing the json and setting the attribute 'isUniqueId=true' for that field
+
+Only fields of type Text can be set as UniqueId.
+Only one field can be set as UniqueId
+The schema of the target dataset must exactly match the schema of the file being loaded.
+
+#+BEGIN_EXAMPLE
+{
+      "name" : "MyId",
+      "fullyQualifiedName" : "MyId",
+      "label" : "MyId",
+      "description" : "MyId",
+      "type" : "Text",
+      "precision" : 18,
+      "scale" : 0,
+      "defaultValue" : "0",
+      "format" : null,
+      "isSystemField" : false,
+      "isUniqueId" : true,
+      "isMultiValue" : false,
+      "multiValueSeparator" : null,
+      "fiscalMonthOffset" : 0,
+      "firstDayOfWeek" : 1,
+      "canTruncateValue" : true,
+      "isSkipped" : false,
+      "decimalSeparator" : "."
+    }
+
 * How do I add computed field to the csv
 1. 1. First run the upload action for your csv. This will generate the default json for your csv
 1. Then Edit the json (use http://www.jsoneditoronline.org/) and at the end of the last field add a new field.
