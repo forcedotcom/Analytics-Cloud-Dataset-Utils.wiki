@@ -105,18 +105,33 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 *Warning multiple dataflows will replace the default dataflow on the server. Please create a copy of the default dataflow locally before creating multiple dataflows*
 
 
-The Server only supports a single workflow. This tools enables multiple Dataflows by storing them locally as separate Dataflow files. When the dataflow is executed by the scheduler. This tool will replace the default server workflow with the contents of this local dataflow file and kick off the dataflow on the server. When the dataflow is finished the server dataflow is replaced by a blank dataflow.
-
-In effect the server dataflow is only used as placeholder for the local dataflows. If you want to keep the default server dataflow you must store it locally by creating a new dataflow locally.
+The Server only supports a single workflow. This tools enables multiple Dataflows by storing them locally as separate Dataflow files. When the dataflow is executed by the local scheduler. This tool will replace the default server workflow with the contents of this local dataflow file and kick off the dataflow on the server. When the dataflow is finished the server dataflow is replaced by a blank dataflow. In effect the server dataflow is only used as placeholder for the local dataflows. If you want to keep the default server dataflow you must store it locally by creating a new dataflow locally.
 
 
 * How does the scheduler work
 
-First you create a schedule and choose the frequency and the dataflows to run at that schedule. When the schedule is triggered the datasetutil will replace the default server dataflow with the locally scheduled dataflow. when the dataflow finishes then the next dataflow is executed.
+First you create a schedule and choose the frequency at which the dataflow should be executed. When the schedule is triggered the datasetutil will replace the default server dataflow with the locally scheduled dataflow. when the dataflow finishes then the next dataflow is executed. 
+
+Once you save the schedule, you must enable it. 
+
+If you want to edit the schedule you must disable it first.
 
 1. You must login manually through the UI for the scheduler to start
 1. The datasetutils must be running all the time
+1. If you choose to run multiple dataflows in the same schedule. The flwos will be executed in the same order you select them in the UI.
 
+* How does file listeners work
+
+File listeners watch for file to appear in the directory. Once a file appears the server automatically picks it up (along with metadata json if present) and uploads it to the dataset configured in the listener
+
+1. You must login manually through the UI for the listener to start
+1. The datasetutils must be running all the time
+1. The listener directory cannot be a top level directory. 
+1. As a best practice you should create separate directories for different files and datasets
+1. The JSON file must be present in the same directory and should have the name <filename>_schema.json. If JSON file is not found the server will generate a new one every time
+1. You must enable a listener after you save it.
+1. You must disable a listener before you can edit it.
+1. After a file is processed it is moved to success or error directories in the parent of the listener directory depending on the status of the upload.
 
 * What all number formats are supported
 
