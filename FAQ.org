@@ -1,3 +1,18 @@
+* How to resolve LOGIN_MUST_USE_SECURITY_TOKEN errors
+If you get the Error Message "Logon Failed- LOGIN_MUST_USE_SECURITY_TOKEN: Inv... " when attempting to login using  datasetutils. The Cause, is that the machine you are running datasetutils on is not part of is not part of the SalesForce Trusted IP Ranges. There are  2 ways to resolve this error.
+
+Resolution 1:
+1. Log into SalesForce with an Administration account
+1. Go to "Account Setup" by clicking the username in the top left panel and selecting "Setup"
+1. Select "Security Controls" > "Network Access" from the menu on the right.
+1. Click "New" to add a new trusted IP range and enter the range of External IP addresses that the datsetutils will use when accessing salesforce.
+
+Resolution 2:
+1. To receive a new security token, sign in to Salesforce org
+1. In Salesforce, click your username at the top, and then select Setup.
+1. Under My Personal Information, click Reset your security token. You will get your token in the email associated with the salesforce login.
+1. When connecting to Salesforce. In the password field enter password+token, for example is password is '1234' and token 'randomtokenstring'. then enter '1234randomtokenstring'
+
 * What happens if a file that is being uploaded has errors
 If some rows fail because of data issues then that row is skipped and written to an error file <file_name>_err.csv, This file has the error and the original row that failed.  The rest of the file is uploaded and processed.
 
@@ -34,7 +49,7 @@ The schema of the target dataset must exactly match the schema of the file being
 #+END_EXAMPLE
 
 * How do I add computed field to the csv
-1. 1. First run the upload action for your csv. This will generate the default json for your csv
+1. First run the upload action for your csv. This will generate the default json for your csv
 1. Then Edit the json (use http://www.jsoneditoronline.org/) and at the end of the last field add a new field.
 1. Make sure the type of the field is the return type of computation formula
 1. In the field set attribute 'isComputedField' to true
