@@ -1,3 +1,10 @@
+* How to resolve SSL handshake errors because of TLSV1.2 change 
+The version of the JCE policy files that are bundled with JRE 7 environment allow  limited cryptography to be
+used. To uses TLSV1.2 you must download the "unlimited strength" policy files which contain no
+restrictions on cryptographic strengths: http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html
+If you are using JRE 8 or higher you will not have these SSL Handshake errors.
+
+
 * How to resolve LOGIN_MUST_USE_SECURITY_TOKEN errors
 If you get the Error Message "Logon Failed- LOGIN_MUST_USE_SECURITY_TOKEN: Inv... " when attempting to login using  datasetutils. The Cause, is that the machine you are running datasetutils on is not part of is not part of the SalesForce Trusted IP Ranges. There are  2 ways to resolve this error.
 
