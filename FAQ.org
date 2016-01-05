@@ -1,7 +1,9 @@
 * How to resolve SSL handshake errors because of TLSV1.2 change 
+
+The easiest solution is to use JRE 8 or higher you will not have these SSL Handshake errors.
+
 The version of the JCE policy files that are bundled with JRE 7 environment allow  limited cryptography to be
 used. To uses TLSV1.2 you must [[http://www.oracle.com/technetwork/java/javase/downloads/jce-7-download-432124.html][download]] the "unlimited strength" policy files which contain no restrictions on cryptographic strengths. Refer to the download readme for installation instructions.
-If you are using JRE 8 or higher you will not have these SSL Handshake errors.
 
 
 * How to resolve LOGIN_MUST_USE_SECURITY_TOKEN errors
