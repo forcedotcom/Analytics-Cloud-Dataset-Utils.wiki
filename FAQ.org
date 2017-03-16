@@ -110,7 +110,7 @@ To achieve this simply set the attribute "sortIndex" : 1 for field OpportunityID
 
 * How do I configure a proxy
 
-1. Click on Menu item in top right corner
+1. Click on Menu item in top right corner of the login screen
 1. Click on Settings Menu
 1. Specify the proxy settings
 
